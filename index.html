@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>다드름: 고음질로 다 듣는 라디오·음악 재생기</title>
+<meta name="description" content="세계 라디오, 팟캐스트, 무료 음악부터 휴대폰 속 녹음·벨소리·영상 소리까지. 속도 조절, 6밴드 이퀄라이저, 공간감, MP3 변환까지 한 앱에서.">
+<meta property="og:title" content="다드름: 고음질로 다 듣는 라디오·음악 재생기">
+<meta property="og:description" content="듣는 것은 무엇이든 다 드름. 라디오, 팟캐스트, 무료 음악, 내 휴대폰 속 모든 소리.">
+<meta property="og:image" content="https://dadrm.com/img/icon.png">
+<link rel="icon" href="img/favicon.png">
+<style>
+:root{--red:#E1251B;--blue:#1846D1;--yellow:#FFD100;--ink:#111;--bg:#FAFAF7;--sub:#555}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Pretendard","Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;word-break:keep-all}
+a{color:var(--blue)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{border-bottom:6px solid var(--ink);background:#fff}
+header .wrap{display:flex;align-items:center;gap:14px;height:72px}
+header img{height:34px}
+header nav{margin-left:auto;display:flex;gap:18px;font-weight:700}
+header nav a{color:var(--ink);text-decoration:none}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:6px;background:var(--ink);border:6px solid var(--ink);margin:28px 0}
+.hero>div{background:#fff}
+.hero .t{padding:34px 30px}
+.hero h1{font-size:clamp(30px,5vw,52px);line-height:1.12;margin:0 0 14px;font-weight:900}
+.hero p{margin:0 0 22px;color:var(--sub);font-size:18px}
+.hero .side{display:grid;grid-template-rows:1fr 90px 60px;gap:6px;background:var(--ink)}
+.hero .side>div{background:#fff}
+.hero .r{background:var(--red)!important;display:flex;align-items:center;justify-content:center}
+.hero .r img{width:150px;height:150px;border-radius:34px;border:5px solid var(--ink);background:#fff}
+.hero .y{background:var(--yellow)!important}
+.hero .b{background:var(--blue)!important}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 20px;border:3px solid var(--ink);border-radius:14px;font-weight:800;text-decoration:none;color:var(--ink);background:#fff}
+.btn.main{background:var(--ink);color:#fff}
+.btn small{font-weight:600;opacity:.75}
+h2{font-size:30px;margin:54px 0 16px;font-weight:900}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.card{background:#fff;border:3px solid var(--ink);border-radius:18px;padding:20px}
+.card h3{margin:0 0 8px;font-size:20px;display:flex;align-items:center;gap:10px}
+.card h3 i{width:16px;height:16px;border:2px solid var(--ink);display:inline-block}
+.card p{margin:0;color:var(--sub)}
+.shots{display:flex;gap:18px;flex-wrap:wrap;justify-content:center;margin-top:10px}
+.shots img{width:min(270px,44vw);border:5px solid var(--ink);border-radius:26px;background:#fff}
+.pro{background:#fff;border:6px solid var(--ink);display:grid;grid-template-columns:110px 1fr;margin-top:8px}
+.pro .c{background:var(--yellow);border-right:6px solid var(--ink)}
+.pro .x{padding:22px 24px}
+.pro ul{margin:8px 0 0;padding-left:20px}
+footer{margin-top:70px;border-top:6px solid var(--ink);background:#fff;padding:26px 0;color:var(--sub);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px 28px}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.hero .side{grid-template-rows:180px 40px 30px}header nav{gap:12px;font-size:15px}.pro{grid-template-columns:40px 1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><img src="img/wordmark.png" alt="다드름"><nav><a href="#feat">기능</a><a href="#pro">프로</a><a href="privacy.html">개인정보</a><a href="#help">문의</a></nav></div></header>
+<main class="wrap">
+<section class="hero">
+  <div class="t">
+    <h1>듣는 것은<br>무엇이든, 다 드름</h1>
+    <p>세계 라디오와 팟캐스트, 무료 음악부터 휴대폰 속 녹음·벨소리·영상 소리까지. 고음질로, 내 속도로, 원하는 공간에서 들어요.</p>
+    <div class="btns">
+      <a class="btn main" href="https://play.google.com/store/apps/details?id=com.dadrm.app">▶ Google Play <small>안드로이드</small></a>
+      <a class="btn" href="#ios"> App Store <small>준비 중</small></a>
+    </div>
+  </div>
+  <div class="side"><div class="r"><img src="img/icon.png" alt="다드름 아이콘"></div><div class="y"></div><div class="b"></div></div>
+</section>
+
+<h2 id="feat">들을거리</h2>
+<div class="grid">
+  <div class="card"><h3><i style="background:var(--red)"></i>세계 인터넷 라디오</h3><p>갈래, 나라, 언어로 골라 들어요. 234개 나라, 89개 언어, 나라마다 수백 개 방송.</p></div>
+  <div class="card"><h3><i style="background:var(--blue)"></i>팟캐스트</h3><p>분야별 순위와 검색, 구독, 들은 곳부터 이어 듣기. 내려받아 두고 비행기에서도.</p></div>
+  <div class="card"><h3><i style="background:var(--yellow)"></i>무료 음악과 오디오북</h3><p>저작권 걱정 없는 음악, 클래식, 라이브 공연, 명작 오디오북을 바로.</p></div>
+  <div class="card"><h3><i style="background:#fff"></i>듣는 중 녹음</h3><p>듣고 있는 라디오를 음질 그대로 MP3로 저장해 다시 들어요.</p></div>
+</div>
+
+<h2>내 휴대폰 속 모든 소리</h2>
+<div class="grid">
+  <div class="card"><h3><i style="background:var(--red)"></i>한 번에 다 찾기</h3><p>음악, 휴대폰 녹음, 통화 녹음, 벨소리, 영상 속 소리까지 모아서 보여 줘요.</p></div>
+  <div class="card"><h3><i style="background:var(--blue)"></i>속도는 바꿔도 음은 그대로</h3><p>0.5배부터 2배까지. 강의, 영어 듣기, 오디오북에 딱 좋아요.</p></div>
+  <div class="card"><h3><i style="background:var(--yellow)"></i>최근 재생 1000곡</h3><p>한 곡 반복, 목록 반복, 섞어 듣기. 들은 것은 자동으로 기억해요.</p></div>
+  <div class="card"><h3><i style="background:#fff"></i>MP3 변환</h3><p>녹음, 벨소리, 영상 속 소리를 MP3 파일로 바꿔 음악 폴더에 저장해요.</p></div>
+</div>
+
+<h2>소리 다듬기</h2>
+<div class="grid">
+  <div class="card"><h3><i style="background:var(--red)"></i>6밴드 이퀄라이저</h3><p>위아래 18dB까지. 저음 강조, 목소리, 밤에 작게 같은 설정도 한 번에.</p></div>
+  <div class="card"><h3><i style="background:var(--blue)"></i>공간감 13곳</h3><p>화장실, 극장, 콘서트홀, 성당, 동굴, 물속까지. 렉시콘 계열 플레이트 리버브로 만들었어요.</p></div>
+  <div class="card"><h3><i style="background:var(--yellow)"></i>소리 크기 200%</h3><p>작게 녹음된 소리도 크게. 음역대 파형은 레이저, 햇살 등 여러 모양으로.</p></div>
+</div>
+
+<div class="shots">
+  <img src="img/listen_radio.jpg" alt="다드름 들을거리 라디오 화면">
+  <img src="img/space_sheet.jpg" alt="다드름 공간감 고르기 화면">
+</div>
+
+<h2 id="pro">다드름 프로</h2>
+<div class="pro"><div class="c"></div><div class="x">
+  <b>거의 모든 기능은 무료예요.</b> 한 번 사면 계속 쓰는 다드름 프로로 이것들이 열려요.
+  <ul><li>공간감 9곳 더 (동굴, 콘서트홀, 성당, 클럽, 힙합, 락, 라디오, 옆방, 물속)</li><li>MP3 변환</li><li>마이크 녹음, 듣는 중 라디오 녹음</li></ul>
+  광고는 없어요.
+</div></div>
+
+<h2 id="ios">아이폰</h2>
+<p>아이폰판을 만들고 있어요. 먼저 재생, 들을거리, 재생목록, 속도 조절이 들어가요.</p>
+
+<h2 id="help">문의</h2>
+<p>쓰다가 막히는 곳이나 바라는 기능은 <a href="mailto:iminia@naver.com">iminia@naver.com</a>으로 보내 주세요.</p>
+</main>
+<footer><div class="wrap"><span>다드름 · 마이클리시 (Miklish), Mike Hwang</span><a href="privacy.html">개인정보처리방침</a><a href="privacy.html#en">Privacy Policy</a><a href="mailto:iminia@naver.com">iminia@naver.com</a></div></footer>
+</body>
+</html>
